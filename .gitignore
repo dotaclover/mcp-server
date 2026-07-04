@@ -1,0 +1,9 @@
+*.exe
+*.dll
+*.so
+mcp-server
+vendor/
+go.sum
+.vscode/
+.idea/
+*.log
